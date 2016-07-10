@@ -12,5 +12,6 @@ The database must not use any copyrighted materials, such as scans or photograph
 First of all, the schema.  I want it to be a relational database, but defined in Prolog syntax.  There are currently the following relations defined in the system: 
 
 * coin(CoinName, Denomination, Currency, Year, State)
+* coin(CoinName, Denomination, Currency, Year, State, Type, Properties)
 * cointype(TypeName, Properties)
 * tran(Type, Market, Location, Timing, Assets, Commission).
